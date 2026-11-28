@@ -15,7 +15,7 @@
     22
    ],
    "gear": {
-    "ilvlEquipped": 336,
+    "ilvlEquipped": 336.25,
     "slots": {
      "head": {
       "ilvl": 334
@@ -413,7 +413,7 @@
    "droptimizerUploadedAt": "2026-11-09T18:53:16.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 336.188,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -464,7 +464,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-11-27T17:43:44.000Z"
+    "updatedAt": "2026-11-28T17:49:40.000Z"
    }
   },
   {
@@ -1011,7 +1011,7 @@
     16
    ],
    "gear": {
-    "ilvlEquipped": 335.125,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1047,13 +1047,13 @@
       "ilvl": 334
      },
      "finger2": {
-      "ilvl": 334
+      "ilvl": 321
      },
      "trinket1": {
       "ilvl": 341
      },
      "trinket2": {
-      "ilvl": 334
+      "ilvl": 328
      },
      "mainhand": {
       "ilvl": 341
@@ -1062,7 +1062,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-11-26T17:39:48.000Z"
+    "updatedAt": "2026-11-28T17:49:44.000Z"
    }
   },
   {
@@ -1461,7 +1461,7 @@
       "ilvl": 321
      }
     },
-    "updatedAt": "2026-11-26T17:39:44.000Z"
+    "updatedAt": "2026-11-28T17:49:41.000Z"
    }
   },
   {
