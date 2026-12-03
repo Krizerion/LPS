@@ -1,5 +1,5 @@
 {
- "startDate": "2026-10-03",
+ "startDate": "2026-10-04",
  "endDate": null,
  "characters": [
   {
@@ -43,6 +43,11 @@
    "attendedPercentage": 100
   },
   {
+   "characterId": 4258514,
+   "name": "Thatcrit",
+   "attendedPercentage": 100
+  },
+  {
    "characterId": 5050452,
    "name": "Moshenji",
    "attendedPercentage": 100
@@ -65,11 +70,6 @@
   {
    "characterId": 6177638,
    "name": "Maity",
-   "attendedPercentage": 94.44444444444444
-  },
-  {
-   "characterId": 4258514,
-   "name": "Thatcrit",
    "attendedPercentage": 94.44444444444444
   },
   {
@@ -101,6 +101,11 @@
    "characterId": 19645454,
    "name": "Obligate",
    "attendedPercentage": 77.77777777777779
+  },
+  {
+   "characterId": 5949076,
+   "name": "Luxeona",
+   "attendedPercentage": 61.11111111111111
   },
   {
    "characterId": 4608754,

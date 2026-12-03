@@ -9,6 +9,12 @@
      "maxItemLevel": 318,
      "items": [
       {
+       "id": 268245,
+       "name": "Entombed Cultist's Sabatons",
+       "slot": "feet",
+       "icon": "inv_boot_plate_raidwarriorulatek_d_01"
+      },
+      {
        "id": 268248,
        "name": "Amani Summoning Shawl",
        "slot": "back",
@@ -75,6 +81,12 @@
        "icon": "inv_jewelcrafting_rubyserpent"
       },
       {
+       "id": 268250,
+       "name": "Sentinel's Vitriolic Chain",
+       "slot": "neck",
+       "icon": "inv_121_jewelry_neck02_green"
+      },
+      {
        "id": 270911,
        "name": "Venomcured Idol",
        "slot": "hands",
@@ -99,12 +111,6 @@
        "icon": "inv_offhand_1h_ulatek_d_01"
       },
       {
-       "id": 268250,
-       "name": "Sentinel's Vitriolic Chain",
-       "slot": "neck",
-       "icon": "inv_121_jewelry_neck02_green"
-      },
-      {
        "id": 270912,
        "name": "Venomcast Idol",
        "slot": "hands",
@@ -123,6 +129,12 @@
      "maxItemLevel": 321,
      "items": [
       {
+       "id": 270929,
+       "name": "Venomforged Icon",
+       "slot": "chest",
+       "icon": "inv_jewelcrafting_rubyserpent"
+      },
+      {
        "id": 268246,
        "name": "Frothing Venom Spaulders",
        "slot": "shoulder",
@@ -139,12 +151,6 @@
        "name": "Venomcured Icon",
        "slot": "chest",
        "icon": "inv_jewelcrafting_purpleserpent"
-      },
-      {
-       "id": 270929,
-       "name": "Venomforged Icon",
-       "slot": "chest",
-       "icon": "inv_jewelcrafting_rubyserpent"
       },
       {
        "id": 270926,
@@ -177,6 +183,12 @@
      "maxItemLevel": 324,
      "items": [
       {
+       "id": 270925,
+       "name": "Venomforged Remnant",
+       "slot": "shoulder",
+       "icon": "inv_jewelcrafting_rubyserpent"
+      },
+      {
        "id": 270164,
        "name": "Gebbo's Bottomless Bag",
        "slot": "trinket",
@@ -199,12 +211,6 @@
        "name": "Errant Scrollsage's Hood",
        "slot": "head",
        "icon": "inv_helm_cloth_raidpriestulatek_d_01"
-      },
-      {
-       "id": 270925,
-       "name": "Venomforged Remnant",
-       "slot": "shoulder",
-       "icon": "inv_jewelcrafting_rubyserpent"
       },
       {
        "id": 270923,
@@ -453,16 +459,16 @@
      "maxItemLevel": 327,
      "items": [
       {
-       "id": 271878,
-       "name": "Chausses of Unbound Rancor",
-       "slot": "legs",
-       "icon": "inv_pant_plate_raiddeathknightulatek_d_01"
-      },
-      {
        "id": 270909,
        "name": "Slumbering Coil Curio",
        "slot": "",
        "icon": "rogue_paralytic_poison"
+      },
+      {
+       "id": 271878,
+       "name": "Chausses of Unbound Rancor",
+       "slot": "legs",
+       "icon": "inv_pant_plate_raiddeathknightulatek_d_01"
       },
       {
        "id": 268265,
@@ -543,6 +549,18 @@
      "maxItemLevel": 318,
      "items": [
       {
+       "id": 268226,
+       "name": "Swelling Sea Spaulders",
+       "slot": "shoulder",
+       "icon": "inv_shoulder_plate_raidpaladinulatek_d_01"
+      },
+      {
+       "id": 268266,
+       "name": "Alluring Bubbleband",
+       "slot": "finger",
+       "icon": "inv_70_raid_ring8c"
+      },
+      {
        "id": 268232,
        "name": "Cincture of the Abyssal Grotto",
        "slot": "waist",
@@ -555,22 +573,10 @@
        "icon": "inv_robe_cloth_raidwarlockulatek_d_01"
       },
       {
-       "id": 268226,
-       "name": "Swelling Sea Spaulders",
-       "slot": "shoulder",
-       "icon": "inv_shoulder_plate_raidpaladinulatek_d_01"
-      },
-      {
        "id": 270167,
        "name": "Wavecaller's Seastone",
        "slot": "trinket",
        "icon": "inv_tradeskillitem_sorcererswater"
-      },
-      {
-       "id": 268266,
-       "name": "Alluring Bubbleband",
-       "slot": "finger",
-       "icon": "inv_70_raid_ring8c"
       },
       {
        "id": 268263,
@@ -650,6 +656,176 @@
   }
  ],
  "upgrades": [
+  {
+   "characterId": 5949076,
+   "itemId": 268245,
+   "itemName": "Entombed Cultist's Sabatons",
+   "slot": "feet",
+   "instanceId": 80,
+   "encounter": "Nek'zali the Soulcoiler",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.4678,
+   "absolute": 891.858,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 270913,
+   "itemName": "Venomforged Idol",
+   "slot": "hands",
+   "instanceId": 80,
+   "encounter": "Entombed Sentinels",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.5459,
+   "absolute": 1040.6374,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 268250,
+   "itemName": "Sentinel's Vitriolic Chain",
+   "slot": "neck",
+   "instanceId": 80,
+   "encounter": "Entombed Sentinels",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.6523,
+   "absolute": 1243.6324,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 270929,
+   "itemName": "Venomforged Icon",
+   "slot": "chest",
+   "instanceId": 80,
+   "encounter": "Vashnik the Malignant",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.7305,
+   "absolute": 1392.7146,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 270925,
+   "itemName": "Venomforged Remnant",
+   "slot": "shoulder",
+   "instanceId": 80,
+   "encounter": "The Lost Explorers",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.5947,
+   "absolute": 1133.6552,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 268220,
+   "itemName": "Scaleplate Strangulators",
+   "slot": "hands",
+   "instanceId": 80,
+   "encounter": "The Twin Fangs",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.6094,
+   "absolute": 1161.6825,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 270909,
+   "itemName": "Slumbering Coil Curio",
+   "slot": "",
+   "instanceId": 80,
+   "encounter": "Ula'tek",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.769,
+   "absolute": 1466.0277,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 271878,
+   "itemName": "Chausses of Unbound Rancor",
+   "slot": "legs",
+   "instanceId": 80,
+   "encounter": "Ula'tek",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.6995,
+   "absolute": 1333.5374,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 268226,
+   "itemName": "Swelling Sea Spaulders",
+   "slot": "shoulder",
+   "instanceId": 81,
+   "encounter": "Nymrissa Wavecaller",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.5674,
+   "absolute": 1081.6031,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
+  {
+   "characterId": 5949076,
+   "itemId": 268266,
+   "itemName": "Alluring Bubbleband",
+   "slot": "finger",
+   "instanceId": 81,
+   "encounter": "Nymrissa Wavecaller",
+   "difficulty": "mythic",
+   "spec": "Retribution",
+   "wishlistName": "Default",
+   "wishlistWeight": 1,
+   "percentage": 0.3226,
+   "absolute": 614.9288,
+   "updatedAt": "2026-10-07T17:41:22.000+00:00",
+   "manuallyEdited": false,
+   "comment": null
+  },
   {
    "characterId": 19340032,
    "itemId": 268248,
