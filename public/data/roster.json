@@ -1,69 +1,6 @@
 {
  "characters": [
   {
-   "id": 5949076,
-   "name": "Luxeona",
-   "realm": "Kazzak",
-   "class": "Paladin",
-   "role": "Melee",
-   "rank": "Main",
-   "status": "tracking",
-   "note": null,
-   "droptimizerUploadedAt": "2026-10-07T17:41:22.000+00:00",
-   "mplusDungeons": [],
-   "gear": {
-    "ilvlEquipped": 335,
-    "slots": {
-     "head": {
-      "ilvl": 334
-     },
-     "neck": {
-      "ilvl": 341
-     },
-     "shoulder": {
-      "ilvl": 331
-     },
-     "back": {
-      "ilvl": 334
-     },
-     "chest": {
-      "ilvl": 334
-     },
-     "waist": {
-      "ilvl": 334
-     },
-     "wrist": {
-      "ilvl": 331
-     },
-     "hands": {
-      "ilvl": 334
-     },
-     "legs": {
-      "ilvl": 334
-     },
-     "feet": {
-      "ilvl": 334
-     },
-     "finger1": {
-      "ilvl": 331
-     },
-     "finger2": {
-      "ilvl": 334
-     },
-     "trinket1": {
-      "ilvl": 341
-     },
-     "trinket2": {
-      "ilvl": 341
-     },
-     "mainhand": {
-      "ilvl": 341
-     }
-    },
-    "updatedAt": "2026-11-15T13:29:07.000Z"
-   }
-  },
-  {
    "id": 19340032,
    "name": "Jorowar",
    "realm": "Draenor",
@@ -1526,7 +1463,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-03T13:45:51.000Z"
+    "updatedAt": "2026-12-04T14:31:01.000Z"
    }
   },
   {
