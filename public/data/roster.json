@@ -126,7 +126,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-02T17:59:50.000Z"
+    "updatedAt": "2026-12-03T18:02:49.000Z"
    }
   },
   {
@@ -141,7 +141,7 @@
    "droptimizerUploadedAt": "2026-10-19T19:24:14.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 334.562,
+    "ilvlEquipped": 334,
     "slots": {
      "head": {
       "ilvl": 334
@@ -192,7 +192,7 @@
       "ilvl": 334
      }
     },
-    "updatedAt": "2026-12-02T17:59:51.000Z"
+    "updatedAt": "2026-12-03T18:02:49.000Z"
    }
   },
   {
@@ -207,7 +207,7 @@
    "droptimizerUploadedAt": "2026-10-28T18:29:06.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.562,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -258,7 +258,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-01T17:55:59.000Z"
+    "updatedAt": "2026-12-03T18:02:01.000Z"
    }
   },
   {
@@ -349,7 +349,7 @@
    "droptimizerUploadedAt": "2026-11-02T18:56:05.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 336.438,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -400,7 +400,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-02T17:59:56.000Z"
+    "updatedAt": "2026-12-03T13:41:50.000Z"
    }
   },
   {
@@ -481,7 +481,7 @@
    "droptimizerUploadedAt": "2026-11-02T18:54:40.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.562,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -535,7 +535,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-02T17:59:49.000Z"
+    "updatedAt": "2026-12-03T18:02:00.000Z"
    }
   },
   {
@@ -550,7 +550,7 @@
    "droptimizerUploadedAt": "2026-10-19T17:12:13.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 333.688,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -601,7 +601,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-02T13:25:49.000Z"
+    "updatedAt": "2026-12-03T18:02:48.000Z"
    }
   },
   {
@@ -616,7 +616,7 @@
    "droptimizerUploadedAt": "2026-11-04T18:17:23.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.812,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -664,7 +664,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-02T14:41:48.000Z"
+    "updatedAt": "2026-12-03T18:02:01.000Z"
    }
   },
   {
@@ -946,7 +946,7 @@
    "droptimizerUploadedAt": null,
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 333.562,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -994,7 +994,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-01T17:55:59.000Z"
+    "updatedAt": "2026-12-03T18:02:47.000Z"
    }
   },
   {
@@ -1013,7 +1013,7 @@
     16
    ],
    "gear": {
-    "ilvlEquipped": 335,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1049,13 +1049,13 @@
       "ilvl": 334
      },
      "finger2": {
-      "ilvl": 334
+      "ilvl": 321
      },
      "trinket1": {
       "ilvl": 341
      },
      "trinket2": {
-      "ilvl": 334
+      "ilvl": 328
      },
      "mainhand": {
       "ilvl": 341
@@ -1064,7 +1064,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-02T22:43:48.000Z"
+    "updatedAt": "2026-12-03T18:02:51.000Z"
    }
   },
   {
@@ -1148,7 +1148,7 @@
    "droptimizerUploadedAt": "2026-10-28T17:15:39.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.562,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1202,7 +1202,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-02T17:59:53.000Z"
+    "updatedAt": "2026-12-03T18:02:49.000Z"
    }
   },
   {
@@ -1475,7 +1475,7 @@
    "droptimizerUploadedAt": "2026-10-19T16:46:46.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.375,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1526,7 +1526,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-11-30T22:54:56.000Z"
+    "updatedAt": "2026-12-03T13:45:51.000Z"
    }
   },
   {
@@ -1595,7 +1595,7 @@
       "ilvl": 321
      }
     },
-    "updatedAt": "2026-10-21T20:49:45.000Z"
+    "updatedAt": "2026-12-03T12:39:58.000Z"
    }
   }
  ]
