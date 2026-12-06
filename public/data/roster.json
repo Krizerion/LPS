@@ -430,13 +430,13 @@
       "ilvl": 334
      },
      "back": {
-      "ilvl": 334
+      "ilvl": 344
      },
      "chest": {
       "ilvl": 334
      },
      "waist": {
-      "ilvl": 334
+      "ilvl": 331
      },
      "shirt": {
       "ilvl": 1
@@ -451,16 +451,16 @@
       "ilvl": 334
      },
      "feet": {
-      "ilvl": 331
-     },
-     "finger1": {
-      "ilvl": 331
-     },
-     "finger2": {
       "ilvl": 334
      },
+     "finger1": {
+      "ilvl": 334
+     },
+     "finger2": {
+      "ilvl": 321
+     },
      "trinket1": {
-      "ilvl": 341
+      "ilvl": 328
      },
      "trinket2": {
       "ilvl": 341
@@ -469,10 +469,10 @@
       "ilvl": 341
      },
      "offhand": {
-      "ilvl": 337
+      "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-03T18:02:00.000Z"
+    "updatedAt": "2026-12-06T18:18:56.000Z"
    }
   },
   {
