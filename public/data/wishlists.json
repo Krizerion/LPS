@@ -411,12 +411,6 @@
        "icon": "inv_boot_cloth_raidmageulatek_d_01"
       },
       {
-       "id": 270169,
-       "name": "Hex Lord's Dooming Idol",
-       "slot": "trinket",
-       "icon": "inv_archaeology_orcclans_crackedidol"
-      },
-      {
        "id": 268222,
        "name": "Reckless Spirit Breastplate",
        "slot": "chest",
@@ -439,6 +433,12 @@
        "name": "Cuisses of the Uncoiled Union",
        "slot": "legs",
        "icon": "inv_pant_mail_raidevokerulatek_d_01"
+      },
+      {
+       "id": 270169,
+       "name": "Hex Lord's Dooming Idol",
+       "slot": "trinket",
+       "icon": "inv_archaeology_orcclans_crackedidol"
       },
       {
        "id": 268259,
@@ -1581,23 +1581,6 @@
    "wishlistWeight": 1,
    "percentage": 1.4587,
    "absolute": 3041.3113,
-   "updatedAt": "2026-10-12T17:36:52.000+00:00",
-   "manuallyEdited": false,
-   "comment": null
-  },
-  {
-   "characterId": 6177638,
-   "itemId": 270169,
-   "itemName": "Hex Lord's Dooming Idol",
-   "slot": "trinket",
-   "instanceId": 80,
-   "encounter": "The Coiled Altar",
-   "difficulty": "mythic",
-   "spec": "Balance",
-   "wishlistName": "Default",
-   "wishlistWeight": 1,
-   "percentage": 0.4189,
-   "absolute": 873.3025,
    "updatedAt": "2026-10-12T17:36:52.000+00:00",
    "manuallyEdited": false,
    "comment": null
