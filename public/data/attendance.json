@@ -1,10 +1,15 @@
 {
- "startDate": "2026-10-07",
+ "startDate": "2026-10-08",
  "endDate": null,
  "characters": [
   {
    "characterId": 19340032,
    "name": "Jorowar",
+   "attendedPercentage": 100
+  },
+  {
+   "characterId": 6177638,
+   "name": "Maity",
    "attendedPercentage": 100
   },
   {
@@ -83,11 +88,6 @@
    "attendedPercentage": 94.11764705882352
   },
   {
-   "characterId": 6177638,
-   "name": "Maity",
-   "attendedPercentage": 94.11764705882352
-  },
-  {
    "characterId": 20197800,
    "name": "Visagge",
    "attendedPercentage": 94.11764705882352
@@ -100,12 +100,12 @@
   {
    "characterId": 19645454,
    "name": "Obligate",
-   "attendedPercentage": 76.47058823529412
+   "attendedPercentage": 82.35294117647058
   },
   {
    "characterId": 4608754,
    "name": "Valahan",
-   "attendedPercentage": 17.64705882352941
+   "attendedPercentage": 11.76470588235294
   }
  ]
 }
