@@ -11,9 +11,7 @@
    "note": "Жоро",
    "droptimizerUploadedAt": "2026-10-26T18:50:30.000+00:00",
    "mplusDungeons": [
-    22,
-    21,
-    21
+    22
    ],
    "gear": {
     "ilvlEquipped": 336,
@@ -211,10 +209,6 @@
    "droptimizerUploadedAt": "2026-10-12T17:36:52.000+00:00",
    "mplusDungeons": [
     11,
-    10,
-    12,
-    10,
-    12,
     10
    ],
    "gear": {
@@ -945,11 +939,7 @@
    "status": "tracking",
    "note": "Вик",
    "droptimizerUploadedAt": "2026-11-13T17:44:25.000+00:00",
-   "mplusDungeons": [
-    15,
-    16,
-    16
-   ],
+   "mplusDungeons": [],
    "gear": {
     "ilvlEquipped": 334,
     "slots": {

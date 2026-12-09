@@ -1,5 +1,5 @@
 {
- "startDate": "2026-10-09",
+ "startDate": "2026-10-10",
  "endDate": null,
  "characters": [
   {
@@ -70,42 +70,42 @@
   {
    "characterId": 4608756,
    "name": "Nelfers",
-   "attendedPercentage": 94.11764705882352
-  },
-  {
-   "characterId": 14879143,
-   "name": "Felinna",
-   "attendedPercentage": 94.11764705882352
+   "attendedPercentage": 94.44444444444444
   },
   {
    "characterId": 5030809,
    "name": "Sherman",
-   "attendedPercentage": 94.11764705882352
+   "attendedPercentage": 94.44444444444444
   },
   {
    "characterId": 14525794,
    "name": "Dawon",
-   "attendedPercentage": 94.11764705882352
+   "attendedPercentage": 94.44444444444444
   },
   {
    "characterId": 20197800,
    "name": "Visagge",
-   "attendedPercentage": 94.11764705882352
+   "attendedPercentage": 94.44444444444444
   },
   {
    "characterId": 20118646,
    "name": "Chadiux",
-   "attendedPercentage": 94.11764705882352
+   "attendedPercentage": 94.44444444444444
+  },
+  {
+   "characterId": 14879143,
+   "name": "Felinna",
+   "attendedPercentage": 88.88888888888889
   },
   {
    "characterId": 19645454,
    "name": "Obligate",
-   "attendedPercentage": 82.35294117647058
+   "attendedPercentage": 77.77777777777779
   },
   {
    "characterId": 4608754,
    "name": "Valahan",
-   "attendedPercentage": 11.76470588235294
+   "attendedPercentage": 11.11111111111111
   }
  ]
 }
