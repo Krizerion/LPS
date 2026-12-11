@@ -51,7 +51,7 @@
       "ilvl": 334
      },
      "finger2": {
-      "ilvl": 334
+      "ilvl": 331
      },
      "trinket1": {
       "ilvl": 341
@@ -61,9 +61,12 @@
      },
      "mainhand": {
       "ilvl": 341
+     },
+     "offhand": {
+      "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-10T23:16:37.000Z"
+    "updatedAt": "2026-12-11T18:40:42.000Z"
    }
   },
   {
@@ -144,7 +147,7 @@
    "droptimizerUploadedAt": "2026-10-28T18:29:06.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.562,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -195,7 +198,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-08T18:24:36.000Z"
+    "updatedAt": "2026-12-11T18:40:41.000Z"
    }
   },
   {
@@ -335,7 +338,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-10T18:40:32.000Z"
+    "updatedAt": "2026-12-11T18:40:43.000Z"
    }
   },
   {
@@ -683,7 +686,7 @@
    "droptimizerUploadedAt": "2026-10-19T17:41:43.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 333.312,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -737,7 +740,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-07T22:45:57.000Z"
+    "updatedAt": "2026-12-11T18:40:43.000Z"
    }
   },
   {
@@ -995,7 +998,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-10T18:40:31.000Z"
+    "updatedAt": "2026-12-11T18:40:42.000Z"
    }
   },
   {
@@ -1199,7 +1202,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-10T18:40:31.000Z"
+    "updatedAt": "2026-12-11T18:40:40.000Z"
    }
   },
   {
@@ -1391,7 +1394,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-09T12:42:27.000Z"
+    "updatedAt": "2026-12-11T18:40:40.000Z"
    }
   },
   {
