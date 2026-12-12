@@ -12,6 +12,7 @@
    "droptimizerUploadedAt": "2026-10-26T18:50:30.000+00:00",
    "mplusDungeons": [
     22,
+    22,
     22
    ],
    "gear": {
@@ -51,7 +52,7 @@
       "ilvl": 334
      },
      "finger2": {
-      "ilvl": 331
+      "ilvl": 334
      },
      "trinket1": {
       "ilvl": 341
@@ -61,12 +62,9 @@
      },
      "mainhand": {
       "ilvl": 341
-     },
-     "offhand": {
-      "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-11T18:40:42.000Z"
+    "updatedAt": "2026-12-12T04:44:35.000Z"
    }
   },
   {
