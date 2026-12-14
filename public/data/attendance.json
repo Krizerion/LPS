@@ -1,5 +1,5 @@
 {
- "startDate": "2026-10-14",
+ "startDate": "2026-10-15",
  "endDate": null,
  "characters": [
   {
@@ -30,6 +30,11 @@
   {
    "characterId": 5050452,
    "name": "Moshenji",
+   "attendedPercentage": 100
+  },
+  {
+   "characterId": 4608756,
+   "name": "Nelfers",
    "attendedPercentage": 100
   },
   {
@@ -68,11 +73,6 @@
    "attendedPercentage": 100
   },
   {
-   "characterId": 4608756,
-   "name": "Nelfers",
-   "attendedPercentage": 94.11764705882352
-  },
-  {
    "characterId": 5030809,
    "name": "Sherman",
    "attendedPercentage": 94.11764705882352
@@ -105,7 +105,7 @@
   {
    "characterId": 4608754,
    "name": "Valahan",
-   "attendedPercentage": 11.76470588235294
+   "attendedPercentage": 5.88235294117647
   }
  ]
 }
