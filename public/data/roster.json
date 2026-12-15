@@ -1079,7 +1079,7 @@
    "droptimizerUploadedAt": "2026-11-02T18:43:54.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 336.438,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1133,7 +1133,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-14T18:19:03.000Z"
+    "updatedAt": "2026-12-15T13:06:48.000Z"
    }
   },
   {
@@ -1148,7 +1148,7 @@
    "droptimizerUploadedAt": "2026-10-28T17:15:39.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335.562,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1202,7 +1202,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-14T18:46:37.000Z"
+    "updatedAt": "2026-12-15T13:06:50.000Z"
    }
   },
   {
@@ -1268,7 +1268,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-15T00:35:38.000Z"
+    "updatedAt": "2026-12-15T13:06:50.000Z"
    }
   },
   {
@@ -1460,7 +1460,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-14T18:24:36.000Z"
+    "updatedAt": "2026-12-15T07:57:51.000Z"
    }
   },
   {
