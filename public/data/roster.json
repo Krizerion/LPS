@@ -14,8 +14,7 @@
     22,
     22,
     12,
-    12,
-    22
+    12
    ],
    "gear": {
     "ilvlEquipped": 336,
@@ -213,9 +212,7 @@
    "droptimizerUploadedAt": "2026-10-12T17:36:52.000+00:00",
    "mplusDungeons": [
     10,
-    3,
-    11,
-    10
+    3
    ],
    "gear": {
     "ilvlEquipped": 335,
@@ -1211,13 +1208,13 @@
    "realm": "Argent Dawn",
    "class": "Hunter",
    "role": "Ranged",
-   "rank": "Alt",
+   "rank": "Main",
    "status": "tracking",
    "note": "Крис",
-   "droptimizerUploadedAt": null,
+   "droptimizerUploadedAt": "2026-10-14T17:39:14.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335,
+    "ilvlEquipped": 336.438,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1256,10 +1253,10 @@
       "ilvl": 334
      },
      "finger2": {
-      "ilvl": 331
+      "ilvl": 334
      },
      "trinket1": {
-      "ilvl": 334
+      "ilvl": 341
      },
      "trinket2": {
       "ilvl": 341
@@ -1403,7 +1400,7 @@
    "realm": "Argent Dawn",
    "class": "Paladin",
    "role": "Melee",
-   "rank": "Main",
+   "rank": "Alt",
    "status": "tracking",
    "note": "Крис",
    "droptimizerUploadedAt": null,
@@ -1460,7 +1457,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-15T07:57:51.000Z"
+    "updatedAt": "2026-12-16T06:56:40.000Z"
    }
   },
   {
