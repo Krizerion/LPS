@@ -18,7 +18,7 @@
     12
    ],
    "gear": {
-    "ilvlEquipped": 336.438,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -66,7 +66,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-17T13:18:42.000Z"
+    "updatedAt": "2026-12-18T13:18:50.000Z"
    }
   },
   {
@@ -1281,7 +1281,7 @@
    "droptimizerUploadedAt": "2026-10-19T18:03:01.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 333.312,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1329,7 +1329,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-15T00:42:47.000Z"
+    "updatedAt": "2026-12-18T13:18:48.000Z"
    }
   },
   {
