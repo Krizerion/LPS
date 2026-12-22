@@ -19,7 +19,7 @@
     12
    ],
    "gear": {
-    "ilvlEquipped": 336.438,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -67,7 +67,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-21T13:37:45.000Z"
+    "updatedAt": "2026-12-22T18:25:10.000Z"
    }
   },
   {
@@ -217,7 +217,7 @@
     3
    ],
    "gear": {
-    "ilvlEquipped": 335.75,
+    "ilvlEquipped": 335,
     "slots": {
      "head": {
       "ilvl": 334
@@ -271,7 +271,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-21T20:11:00.000Z"
+    "updatedAt": "2026-12-22T18:25:11.000Z"
    }
   },
   {
@@ -538,7 +538,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-22T14:28:15.000Z"
+    "updatedAt": "2026-12-22T18:25:10.000Z"
    }
   },
   {
@@ -949,7 +949,7 @@
    "droptimizerUploadedAt": null,
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 333.562,
+    "ilvlEquipped": 333,
     "slots": {
      "head": {
       "ilvl": 334
@@ -997,7 +997,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-17T02:37:40.000Z"
+    "updatedAt": "2026-12-22T18:25:09.000Z"
    }
   },
   {
@@ -1012,7 +1012,7 @@
    "droptimizerUploadedAt": "2026-11-13T17:44:25.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 334.75,
+    "ilvlEquipped": 334,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1063,7 +1063,7 @@
       "ilvl": 337
      }
     },
-    "updatedAt": "2026-12-21T13:28:01.000Z"
+    "updatedAt": "2026-12-22T18:25:11.000Z"
    }
   },
   {
@@ -1147,7 +1147,7 @@
    "droptimizerUploadedAt": "2026-10-28T17:15:39.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 335,
+    "ilvlEquipped": 335.562,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1216,7 +1216,7 @@
    "droptimizerUploadedAt": "2026-10-14T17:39:14.000+00:00",
    "mplusDungeons": [],
    "gear": {
-    "ilvlEquipped": 336.438,
+    "ilvlEquipped": 336,
     "slots": {
      "head": {
       "ilvl": 334
@@ -1267,7 +1267,7 @@
       "ilvl": 341
      }
     },
-    "updatedAt": "2026-12-21T17:07:50.000Z"
+    "updatedAt": "2026-12-22T18:25:10.000Z"
    }
   },
   {
