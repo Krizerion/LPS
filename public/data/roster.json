@@ -12,11 +12,7 @@
    "droptimizerUploadedAt": "2026-10-26T18:50:30.000+00:00",
    "mplusDungeons": [
     22,
-    16,
-    22,
-    22,
-    12,
-    12
+    16
    ],
    "gear": {
     "ilvlEquipped": 336,
@@ -212,10 +208,7 @@
    "status": "tracking",
    "note": "Ицо",
    "droptimizerUploadedAt": "2026-10-12T17:36:52.000+00:00",
-   "mplusDungeons": [
-    10,
-    3
-   ],
+   "mplusDungeons": [],
    "gear": {
     "ilvlEquipped": 335,
     "slots": {
