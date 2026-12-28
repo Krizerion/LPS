@@ -1,5 +1,5 @@
 {
- "startDate": "2026-10-28",
+ "startDate": "2026-10-29",
  "endDate": null,
  "characters": [
   {
@@ -85,22 +85,22 @@
   {
    "characterId": 14525794,
    "name": "Dawon",
-   "attendedPercentage": 93.75
+   "attendedPercentage": 93.33333333333333
   },
   {
    "characterId": 14879143,
    "name": "Felinna",
-   "attendedPercentage": 87.5
+   "attendedPercentage": 86.66666666666667
   },
   {
    "characterId": 20118646,
    "name": "Chadiux",
-   "attendedPercentage": 87.5
+   "attendedPercentage": 86.66666666666667
   },
   {
    "characterId": 19645454,
    "name": "Obligate",
-   "attendedPercentage": 62.5
+   "attendedPercentage": 60
   },
   {
    "characterId": 4608754,
